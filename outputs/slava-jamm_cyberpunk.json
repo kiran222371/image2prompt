@@ -1,0 +1,59 @@
+{
+  "input_image": "examples\\slava-jamm.jpg",
+  "style": "cyberpunk",
+  "subject_hint": "a character in a stylised scene",
+  "metrics": {
+    "brightness": 0.060353584587574005,
+    "contrast": 0.17702345550060272,
+    "saturation": 0.019442366436123848,
+    "warmth": 0.0022386163473129272,
+    "width": 4128.0,
+    "height": 6192.0
+  },
+  "cues": {
+    "mood": [
+      "mysterious",
+      "tense",
+      "cinematic noir",
+      "melancholic",
+      "subtle"
+    ],
+    "lighting": [
+      "low-key lighting",
+      "deep shadows"
+    ],
+    "color": [
+      "muted palette",
+      "desaturated tones",
+      "neutral temperature"
+    ],
+    "intensity": [
+      "quiet energy"
+    ],
+    "composition": [
+      "clear midtones",
+      "readable forms"
+    ]
+  },
+  "cue_block": "MOOD: mysterious, tense, cinematic noir, melancholic, subtle\nLIGHTING: low-key lighting, deep shadows\nCOLOR: muted palette, desaturated tones, neutral temperature\nINTENSITY: quiet energy\nCOMPOSITION: clear midtones, readable forms",
+  "style_block": "STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night",
+  "combined_block": "STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night\nMOOD: mysterious, tense, cinematic noir, melancholic, subtle\nLIGHTING: low-key lighting, deep shadows\nCOLOR: muted palette, desaturated tones, neutral temperature\nINTENSITY: quiet energy\nCOMPOSITION: clear midtones, readable forms",
+  "embedding_dim": 2048,
+  "embedding_sample": [
+    0.34192749857902527,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5834211111068726,
+    0.7132050395011902,
+    0.0,
+    0.20169271528720856,
+    0.0
+  ],
+  "final_prompts": [
+    "a character in a stylised scene, cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night. STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night MOOD: mysterious, tense, cinematic noir, melancholic, subtle LIGHTING: low-key lighting, deep shadows COLOR: muted palette, desaturated tones, neutral temperature INTENSITY: quiet energy COMPOSITION: clear midtones, readable forms. high quality, detailed, concept art.",
+    "cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night. a character in a stylised scene. Emphasise: STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night | MOOD: mysterious, tense, cinematic noir, melancholic, subtle | LIGHTING: low-key lighting, deep shadows | COLOR: muted palette, desaturated tones, neutral temperature | INTENSITY: quiet energy | COMPOSITION: clear midtones, readable forms. wide shot, cinematic composition, strong atmosphere.",
+    "a character in a stylised scene rendered as cyberpunk. Art direction notes: STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night / MOOD: mysterious, tense, cinematic noir, melancholic, subtle / LIGHTING: low-key lighting, deep shadows / COLOR: muted palette, desaturated tones, neutral temperature / INTENSITY: quiet energy / COMPOSITION: clear midtones, readable forms. clean shapes, strong readability, mood-focused lighting."
+  ]
+}

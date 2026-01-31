@@ -1,0 +1,58 @@
+{
+  "input_image": "examples\\klara-kulikova.jpg",
+  "style": "van_gogh",
+  "subject_hint": "a portrait in a calm atmosphere",
+  "metrics": {
+    "brightness": 0.37246158719062805,
+    "contrast": 0.12861821055412292,
+    "saturation": 0.30240172147750854,
+    "warmth": 0.10353869199752808,
+    "width": 3648.0,
+    "height": 5472.0
+  },
+  "cues": {
+    "mood": [
+      "natural",
+      "grounded",
+      "nostalgic",
+      "romantic"
+    ],
+    "lighting": [
+      "balanced lighting"
+    ],
+    "color": [
+      "harmonious colors",
+      "moderate saturation",
+      "warm highlights",
+      "sunset warmth"
+    ],
+    "intensity": [
+      "steady energy"
+    ],
+    "composition": [
+      "clear midtones",
+      "readable forms"
+    ]
+  },
+  "cue_block": "MOOD: natural, grounded, nostalgic, romantic\nLIGHTING: balanced lighting\nCOLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth\nINTENSITY: steady energy\nCOMPOSITION: clear midtones, readable forms",
+  "style_block": "STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color",
+  "combined_block": "STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color\nMOOD: natural, grounded, nostalgic, romantic\nLIGHTING: balanced lighting\nCOLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth\nINTENSITY: steady energy\nCOMPOSITION: clear midtones, readable forms",
+  "embedding_dim": 2048,
+  "embedding_sample": [
+    0.0,
+    0.0,
+    0.07986874133348465,
+    0.0,
+    0.0,
+    0.0,
+    1.1998047828674316,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "final_prompts": [
+    "a portrait in a calm atmosphere, Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color. STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color MOOD: natural, grounded, nostalgic, romantic LIGHTING: balanced lighting COLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth INTENSITY: steady energy COMPOSITION: clear midtones, readable forms. high quality, detailed, concept art.",
+    "Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color. a portrait in a calm atmosphere. Emphasise: STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color | MOOD: natural, grounded, nostalgic, romantic | LIGHTING: balanced lighting | COLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth | INTENSITY: steady energy | COMPOSITION: clear midtones, readable forms. wide shot, cinematic composition, strong atmosphere.",
+    "a portrait in a calm atmosphere rendered as van_gogh. Art direction notes: STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color / MOOD: natural, grounded, nostalgic, romantic / LIGHTING: balanced lighting / COLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth / INTENSITY: steady energy / COMPOSITION: clear midtones, readable forms. clean shapes, strong readability, mood-focused lighting."
+  ]
+}

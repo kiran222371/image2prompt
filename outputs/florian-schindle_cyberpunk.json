@@ -1,0 +1,58 @@
+{
+  "input_image": "examples\\florian-schindle.jpg",
+  "style": "cyberpunk",
+  "subject_hint": "a character in a stylised scene",
+  "metrics": {
+    "brightness": 0.6348069906234741,
+    "contrast": 0.20684994757175446,
+    "saturation": 0.21865281462669373,
+    "warmth": 0.092845618724823,
+    "width": 5464.0,
+    "height": 8192.0
+  },
+  "cues": {
+    "mood": [
+      "natural",
+      "grounded",
+      "nostalgic",
+      "romantic"
+    ],
+    "lighting": [
+      "balanced lighting"
+    ],
+    "color": [
+      "harmonious colors",
+      "moderate saturation",
+      "warm highlights",
+      "sunset warmth"
+    ],
+    "intensity": [
+      "steady energy"
+    ],
+    "composition": [
+      "clear midtones",
+      "readable forms"
+    ]
+  },
+  "cue_block": "MOOD: natural, grounded, nostalgic, romantic\nLIGHTING: balanced lighting\nCOLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth\nINTENSITY: steady energy\nCOMPOSITION: clear midtones, readable forms",
+  "style_block": "STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night",
+  "combined_block": "STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night\nMOOD: natural, grounded, nostalgic, romantic\nLIGHTING: balanced lighting\nCOLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth\nINTENSITY: steady energy\nCOMPOSITION: clear midtones, readable forms",
+  "embedding_dim": 2048,
+  "embedding_sample": [
+    0.0733923390507698,
+    0.003216689918190241,
+    0.0,
+    0.0,
+    0.0073239849880337715,
+    0.0,
+    1.2471413612365723,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "final_prompts": [
+    "a character in a stylised scene, cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night. STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night MOOD: natural, grounded, nostalgic, romantic LIGHTING: balanced lighting COLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth INTENSITY: steady energy COMPOSITION: clear midtones, readable forms. high quality, detailed, concept art.",
+    "cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night. a character in a stylised scene. Emphasise: STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night | MOOD: natural, grounded, nostalgic, romantic | LIGHTING: balanced lighting | COLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth | INTENSITY: steady energy | COMPOSITION: clear midtones, readable forms. wide shot, cinematic composition, strong atmosphere.",
+    "a character in a stylised scene rendered as cyberpunk. Art direction notes: STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night / MOOD: natural, grounded, nostalgic, romantic / LIGHTING: balanced lighting / COLOR: harmonious colors, moderate saturation, warm highlights, sunset warmth / INTENSITY: steady energy / COMPOSITION: clear midtones, readable forms. clean shapes, strong readability, mood-focused lighting."
+  ]
+}

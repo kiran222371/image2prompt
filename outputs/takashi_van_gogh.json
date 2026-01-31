@@ -1,0 +1,60 @@
+{
+  "input_image": "examples\\takashi.jpg",
+  "style": "van_gogh",
+  "subject_hint": "a portrait in a calm atmosphere",
+  "metrics": {
+    "brightness": 0.4835730791091919,
+    "contrast": 0.07208320498466492,
+    "saturation": 0.21416442096233368,
+    "warmth": -0.13231754302978516,
+    "width": 2551.0,
+    "height": 3402.0
+  },
+  "cues": {
+    "mood": [
+      "natural",
+      "grounded",
+      "dreamy",
+      "soft",
+      "futuristic",
+      "cold elegance"
+    ],
+    "lighting": [
+      "balanced lighting"
+    ],
+    "color": [
+      "harmonious colors",
+      "moderate saturation",
+      "cool shadows",
+      "blue-cyan accents"
+    ],
+    "intensity": [
+      "steady energy"
+    ],
+    "composition": [
+      "soft gradients",
+      "gentle tonal range"
+    ]
+  },
+  "cue_block": "MOOD: natural, grounded, dreamy, soft, futuristic, cold elegance\nLIGHTING: balanced lighting\nCOLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents\nINTENSITY: steady energy\nCOMPOSITION: soft gradients, gentle tonal range",
+  "style_block": "STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color",
+  "combined_block": "STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color\nMOOD: natural, grounded, dreamy, soft, futuristic, cold elegance\nLIGHTING: balanced lighting\nCOLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents\nINTENSITY: steady energy\nCOMPOSITION: soft gradients, gentle tonal range",
+  "embedding_dim": 2048,
+  "embedding_sample": [
+    0.08180344849824905,
+    0.0,
+    0.0531034842133522,
+    0.0,
+    0.0,
+    0.02513868175446987,
+    0.11700527369976044,
+    0.0,
+    0.011308830231428146,
+    0.0
+  ],
+  "final_prompts": [
+    "a portrait in a calm atmosphere, Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color. STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color MOOD: natural, grounded, dreamy, soft, futuristic, cold elegance LIGHTING: balanced lighting COLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents INTENSITY: steady energy COMPOSITION: soft gradients, gentle tonal range. high quality, detailed, concept art.",
+    "Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color. a portrait in a calm atmosphere. Emphasise: STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color | MOOD: natural, grounded, dreamy, soft, futuristic, cold elegance | LIGHTING: balanced lighting | COLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents | INTENSITY: steady energy | COMPOSITION: soft gradients, gentle tonal range. wide shot, cinematic composition, strong atmosphere.",
+    "a portrait in a calm atmosphere rendered as van_gogh. Art direction notes: STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color / MOOD: natural, grounded, dreamy, soft, futuristic, cold elegance / LIGHTING: balanced lighting / COLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents / INTENSITY: steady energy / COMPOSITION: soft gradients, gentle tonal range. clean shapes, strong readability, mood-focused lighting."
+  ]
+}

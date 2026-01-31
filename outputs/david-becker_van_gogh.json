@@ -1,0 +1,62 @@
+{
+  "input_image": "examples\\david-becker.jpg",
+  "style": "van_gogh",
+  "subject_hint": "a portrait in a calm atmosphere",
+  "metrics": {
+    "brightness": 0.2582642138004303,
+    "contrast": 0.20177635550498962,
+    "saturation": 0.16060706973075867,
+    "warmth": 0.12823419272899628,
+    "width": 3865.0,
+    "height": 5797.0
+  },
+  "cues": {
+    "mood": [
+      "mysterious",
+      "tense",
+      "cinematic noir",
+      "melancholic",
+      "subtle",
+      "nostalgic",
+      "romantic"
+    ],
+    "lighting": [
+      "low-key lighting",
+      "deep shadows"
+    ],
+    "color": [
+      "muted palette",
+      "desaturated tones",
+      "warm highlights",
+      "sunset warmth"
+    ],
+    "intensity": [
+      "quiet energy"
+    ],
+    "composition": [
+      "clear midtones",
+      "readable forms"
+    ]
+  },
+  "cue_block": "MOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic\nLIGHTING: low-key lighting, deep shadows\nCOLOR: muted palette, desaturated tones, warm highlights, sunset warmth\nINTENSITY: quiet energy\nCOMPOSITION: clear midtones, readable forms",
+  "style_block": "STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color",
+  "combined_block": "STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color\nMOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic\nLIGHTING: low-key lighting, deep shadows\nCOLOR: muted palette, desaturated tones, warm highlights, sunset warmth\nINTENSITY: quiet energy\nCOMPOSITION: clear midtones, readable forms",
+  "embedding_dim": 2048,
+  "embedding_sample": [
+    0.0,
+    0.008227440528571606,
+    0.0,
+    0.0,
+    0.02363075502216816,
+    0.0,
+    0.9481420516967773,
+    0.0,
+    0.0,
+    0.020629841834306717
+  ],
+  "final_prompts": [
+    "a portrait in a calm atmosphere, Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color. STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color MOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic LIGHTING: low-key lighting, deep shadows COLOR: muted palette, desaturated tones, warm highlights, sunset warmth INTENSITY: quiet energy COMPOSITION: clear midtones, readable forms. high quality, detailed, concept art.",
+    "Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color. a portrait in a calm atmosphere. Emphasise: STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color | MOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic | LIGHTING: low-key lighting, deep shadows | COLOR: muted palette, desaturated tones, warm highlights, sunset warmth | INTENSITY: quiet energy | COMPOSITION: clear midtones, readable forms. wide shot, cinematic composition, strong atmosphere.",
+    "a portrait in a calm atmosphere rendered as van_gogh. Art direction notes: STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color / MOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic / LIGHTING: low-key lighting, deep shadows / COLOR: muted palette, desaturated tones, warm highlights, sunset warmth / INTENSITY: quiet energy / COMPOSITION: clear midtones, readable forms. clean shapes, strong readability, mood-focused lighting."
+  ]
+}

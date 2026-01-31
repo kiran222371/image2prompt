@@ -1,0 +1,62 @@
+{
+  "input_image": "examples\\maximilian-bungart.jpg",
+  "style": "cyberpunk",
+  "subject_hint": "a character in a stylised scene",
+  "metrics": {
+    "brightness": 0.15192589163780212,
+    "contrast": 0.15757964551448822,
+    "saturation": 0.10369815677404404,
+    "warmth": 0.07986018061637878,
+    "width": 3649.0,
+    "height": 5444.0
+  },
+  "cues": {
+    "mood": [
+      "mysterious",
+      "tense",
+      "cinematic noir",
+      "melancholic",
+      "subtle",
+      "nostalgic",
+      "romantic"
+    ],
+    "lighting": [
+      "low-key lighting",
+      "deep shadows"
+    ],
+    "color": [
+      "muted palette",
+      "desaturated tones",
+      "warm highlights",
+      "sunset warmth"
+    ],
+    "intensity": [
+      "quiet energy"
+    ],
+    "composition": [
+      "clear midtones",
+      "readable forms"
+    ]
+  },
+  "cue_block": "MOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic\nLIGHTING: low-key lighting, deep shadows\nCOLOR: muted palette, desaturated tones, warm highlights, sunset warmth\nINTENSITY: quiet energy\nCOMPOSITION: clear midtones, readable forms",
+  "style_block": "STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night",
+  "combined_block": "STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night\nMOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic\nLIGHTING: low-key lighting, deep shadows\nCOLOR: muted palette, desaturated tones, warm highlights, sunset warmth\nINTENSITY: quiet energy\nCOMPOSITION: clear midtones, readable forms",
+  "embedding_dim": 2048,
+  "embedding_sample": [
+    1.6475859880447388,
+    0.0,
+    0.0775127187371254,
+    0.019406571984291077,
+    0.022111736238002777,
+    0.0,
+    0.2478746920824051,
+    0.0,
+    0.1553621143102646,
+    0.10541727393865585
+  ],
+  "final_prompts": [
+    "a character in a stylised scene, cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night. STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night MOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic LIGHTING: low-key lighting, deep shadows COLOR: muted palette, desaturated tones, warm highlights, sunset warmth INTENSITY: quiet energy COMPOSITION: clear midtones, readable forms. high quality, detailed, concept art.",
+    "cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night. a character in a stylised scene. Emphasise: STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night | MOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic | LIGHTING: low-key lighting, deep shadows | COLOR: muted palette, desaturated tones, warm highlights, sunset warmth | INTENSITY: quiet energy | COMPOSITION: clear midtones, readable forms. wide shot, cinematic composition, strong atmosphere.",
+    "a character in a stylised scene rendered as cyberpunk. Art direction notes: STYLE: cyberpunk style, neon lights, rainy streets, holograms, high-tech low-life, cinematic night / MOOD: mysterious, tense, cinematic noir, melancholic, subtle, nostalgic, romantic / LIGHTING: low-key lighting, deep shadows / COLOR: muted palette, desaturated tones, warm highlights, sunset warmth / INTENSITY: quiet energy / COMPOSITION: clear midtones, readable forms. clean shapes, strong readability, mood-focused lighting."
+  ]
+}

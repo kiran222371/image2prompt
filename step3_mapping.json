@@ -1,0 +1,38 @@
+{
+  "input_image": "examples\\takashi.jpg",
+  "metrics": {
+    "brightness": 0.4835730791091919,
+    "contrast": 0.07208320498466492,
+    "saturation": 0.21416442096233368,
+    "warmth": -0.13231754302978516,
+    "width": 2551.0,
+    "height": 3402.0
+  },
+  "cues": {
+    "mood": [
+      "natural",
+      "grounded",
+      "dreamy",
+      "soft",
+      "futuristic",
+      "cold elegance"
+    ],
+    "lighting": [
+      "balanced lighting"
+    ],
+    "color": [
+      "harmonious colors",
+      "moderate saturation",
+      "cool shadows",
+      "blue-cyan accents"
+    ],
+    "intensity": [
+      "steady energy"
+    ],
+    "composition": [
+      "soft gradients",
+      "gentle tonal range"
+    ]
+  },
+  "cue_block_for_llm": "MOOD: natural, grounded, dreamy, soft, futuristic, cold elegance\nLIGHTING: balanced lighting\nCOLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents\nINTENSITY: steady energy\nCOMPOSITION: soft gradients, gentle tonal range"
+}

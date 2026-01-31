@@ -1,0 +1,12 @@
+{
+  "input_mapping_json": "step3_mapping.json",
+  "style": "van_gogh",
+  "subject_hint": "a portrait in a calm atmosphere",
+  "style_block": "STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color",
+  "combined_cue_block": "STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color\nMOOD: natural, grounded, dreamy, soft, futuristic, cold elegance\nLIGHTING: balanced lighting\nCOLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents\nINTENSITY: steady energy\nCOMPOSITION: soft gradients, gentle tonal range",
+  "final_prompts": [
+    "a portrait in a calm atmosphere, Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color. STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color MOOD: natural, grounded, dreamy, soft, futuristic, cold elegance LIGHTING: balanced lighting COLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents INTENSITY: steady energy COMPOSITION: soft gradients, gentle tonal range. high quality, detailed, concept art.",
+    "Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color. a portrait in a calm atmosphere. Emphasise: STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color | MOOD: natural, grounded, dreamy, soft, futuristic, cold elegance | LIGHTING: balanced lighting | COLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents | INTENSITY: steady energy | COMPOSITION: soft gradients, gentle tonal range. wide shot, cinematic composition, strong atmosphere.",
+    "a portrait in a calm atmosphere rendered as van_gogh. Art direction notes: STYLE: Van Gogh style, thick impasto brushstrokes, swirling motion, oil paint texture, expressive color / MOOD: natural, grounded, dreamy, soft, futuristic, cold elegance / LIGHTING: balanced lighting / COLOR: harmonious colors, moderate saturation, cool shadows, blue-cyan accents / INTENSITY: steady energy / COMPOSITION: soft gradients, gentle tonal range. clean shapes, strong readability, mood-focused lighting."
+  ]
+}
